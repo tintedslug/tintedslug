@@ -2,6 +2,8 @@
 
 Mediocre programmer
 
+A bunch of what I do is heavily inspired by upio (notpoiu)
+
 I know Lua/Luau, most beginner languages, and a bit of C.
 
 I jump from project to project a bunch
