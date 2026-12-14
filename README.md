@@ -5,3 +5,5 @@ Mediocre programmer
 I know Lua/Luau, most beginner languages, and a bit of C.
 
 I jump from project to project a bunch
+
+Currently working on: Basalt, an open-source Roblox/luau ui framework, and Bismuth, a Roblox script hub built upon basalt.
