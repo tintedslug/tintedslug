@@ -1,4 +1,4 @@
-[![Discord Presence](https://lanyard.cnrad.dev/api/:1133819216135458957)](https://discord.com/users/:1133819216135458957)
+[![Discord Presence](https://lanyard.cnrad.dev/api/1133819216135458957)](https://discord.com/users/1133819216135458957)
 
 Mediocre programmer
 I know Lua/Luau, most beginner languages, and a bit of C.
